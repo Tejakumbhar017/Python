@@ -1,0 +1,158 @@
+[
+  {
+    "id": 401,
+    "name": "Backend Engineer",
+    "description": "Builds and operates server-side applications, business logic, databases, and REST APIs.",
+    "skill_ids": [1, 3, 4, 5, "java-programming", "spring-boot-development", "nodejs-development", 6, "database-development", 9]
+  },
+  {
+    "id": 402,
+    "name": ".NET Developer",
+    "description": "Develops enterprise applications, web APIs, and backend services using C#, .NET, and ASP.NET Core.",
+    "skill_ids": [3, 4, 5, 6, 7, 8, 9, 10]
+  },
+  {
+    "id": 403,
+    "name": "Java Developer",
+    "description": "Builds object-oriented applications and backend services using Java, collections, exception handling, and testing frameworks.",
+    "skill_ids": ["java-programming", "object-oriented-programming", "java-collections", "exception-handling", "multithreading", "jdbc", "junit-testing"]
+  },
+  {
+    "id": 404,
+    "name": "Spring Boot Developer",
+    "description": "Builds production-ready Java REST APIs, database-driven services, and microservices using Spring Boot.",
+    "skill_ids": ["java-programming", "spring-core", "spring-boot-development", "spring-mvc", "spring-data-jpa", "spring-security", "rest-api-development", "spring-boot-testing"]
+  },
+  {
+    "id": 405,
+    "name": "Python Developer",
+    "description": "Develops automation scripts, backend applications, APIs, and data-processing solutions using Python.",
+    "skill_ids": [1, "object-oriented-programming", "rest-api-development", "database-development", "python-testing", "asynchronous-programming"]
+  },
+  {
+    "id": 406,
+    "name": "Node.js Developer",
+    "description": "Builds asynchronous backend services, REST APIs, and real-time applications using JavaScript and Node.js.",
+    "skill_ids": ["javascript-programming", "nodejs-development", "expressjs", "rest-api-development", "npm", "asynchronous-programming", "authentication-and-authorization", "nodejs-testing"]
+  },
+  {
+    "id": 407,
+    "name": "Frontend Engineer",
+    "description": "Builds accessible, responsive, and interactive user interfaces for web applications.",
+    "skill_ids": ["html-css", "javascript-programming", "react-fundamentals", "react-components", "react-hooks", "state-management", "react-router", "api-integration", "frontend-testing"]
+  },
+  {
+    "id": 408,
+    "name": "React Developer",
+    "description": "Develops reusable UI components and single-page applications using React and modern JavaScript.",
+    "skill_ids": ["javascript-programming", "react-fundamentals", "jsx", "react-components", "react-hooks", "state-management", "react-router", "api-integration", "react-testing"]
+  },
+  {
+    "id": 409,
+    "name": "Full Stack Engineer",
+    "description": "Develops end-to-end applications by integrating frontend interfaces, backend APIs, databases, and deployment workflows.",
+    "skill_ids": ["javascript-programming", "react-fundamentals", 1, 4, 6, "database-development", "version-control", "software-testing"]
+  },
+  {
+    "id": 410,
+    "name": "API Engineer",
+    "description": "Designs, develops, secures, documents, and maintains reliable APIs and service integration contracts.",
+    "skill_ids": [6, 5, "spring-boot-development", "nodejs-development", "authentication-and-authorization", "api-testing", "api-documentation"]
+  },
+  {
+    "id": 411,
+    "name": "Database Engineer",
+    "description": "Designs database schemas, optimizes queries, manages data integrity, and supports reliable data access.",
+    "skill_ids": ["sql-programming", "database-development", "database-design", "database-administration", "query-optimization", 7, "jdbc"]
+  },
+  {
+    "id": 412,
+    "name": "Cloud Engineer",
+    "description": "Designs, provisions, secures, and operates cloud infrastructure, managed services, and application environments.",
+    "skill_ids": [2, "linux-fundamentals", "networking", "containerization", "cicd", "security-engineering", "observability-monitoring"]
+  },
+  {
+    "id": 413,
+    "name": "Azure Cloud Engineer",
+    "description": "Deploys and manages applications, networking, identity, storage, and compute resources on Microsoft Azure.",
+    "skill_ids": [2, "azure-administration", "azure-networking", "azure-compute", "azure-storage", "cloud-security", "cicd"]
+  },
+  {
+    "id": 414,
+    "name": "DevOps Engineer",
+    "description": "Automates software builds, testing, infrastructure provisioning, deployments, and operational monitoring.",
+    "skill_ids": ["devops", "linux-fundamentals", "shell-scripting", "containerization", "kubernetes", "cicd", "version-control", "observability-monitoring"]
+  },
+  {
+    "id": 415,
+    "name": "Site Reliability Engineer",
+    "description": "Improves system availability, resilience, performance, and operational reliability through automation and observability.",
+    "skill_ids": ["linux-administration", "networking", "observability-monitoring", "distributed-systems", "incident-management", "performance-testing", "automation-scripting"]
+  },
+  {
+    "id": 416,
+    "name": "Automation Test Engineer",
+    "description": "Automates API, UI, integration, and regression testing to improve software quality and release confidence.",
+    "skill_ids": ["software-testing", "automation-testing", "api-testing", "javascript-programming", "nodejs-testing", 10, "performance-testing", "cicd"]
+  },
+  {
+    "id": 417,
+    "name": "Quality Assurance Engineer",
+    "description": "Validates functional and non-functional requirements through test planning, execution, defect tracking, and quality analysis.",
+    "skill_ids": ["software-testing", "manual-testing", "test-case-design", "api-testing", "regression-testing", "defect-management", "agile-project-management"]
+  },
+  {
+    "id": 418,
+    "name": "Software Architect",
+    "description": "Defines system structure, component boundaries, integration contracts, design principles, and architectural decisions.",
+    "skill_ids": ["software-architecture", "software-design", "design-patterns", 11, "distributed-systems", "security-engineering", "observability-monitoring"]
+  },
+  {
+    "id": 419,
+    "name": "Solution Architect",
+    "description": "Translates business requirements into secure, scalable solutions spanning applications, integrations, data, and cloud infrastructure.",
+    "skill_ids": ["software-architecture", "cloud-architecture", "api-development", "database-development", "security-engineering", "distributed-systems", "technical-documentation"]
+  },
+  {
+    "id": 420,
+    "name": "AI Engineer",
+    "description": "Integrates AI models into applications and builds workflows for inference, evaluation, retrieval, and tool execution.",
+    "skill_ids": [1, "ai-machine-learning", "generative-ai", "api-development", "data-engineering", 2, "software-testing"]
+  },
+  {
+    "id": 421,
+    "name": "Generative AI Engineer",
+    "description": "Builds LLM-powered applications using prompt engineering, retrieval-augmented generation, tool calling, evaluation, and guardrails.",
+    "skill_ids": [1, "generative-ai", "ai-machine-learning", "api-development", "database-development", 2, "observability-monitoring"]
+  },
+  {
+    "id": 422,
+    "name": "Data Engineer",
+    "description": "Builds reliable data ingestion, transformation, storage, and processing pipelines for analytics and applications.",
+    "skill_ids": [1, "sql-programming", "data-engineering", "database-development", "distributed-systems", 2, "cicd"]
+  },
+  {
+    "id": 423,
+    "name": "Security Engineer",
+    "description": "Protects applications and infrastructure through secure design, identity controls, vulnerability assessment, and security monitoring.",
+    "skill_ids": ["security-engineering", "networking", "linux-administration", "cloud-security", "authentication-and-authorization", "security-testing"]
+  },
+  {
+    "id": 424,
+    "name": "Technical Lead",
+    "description": "Guides engineering teams on technical design, code quality, implementation choices, delivery practices, and mentoring.",
+    "skill_ids": ["software-architecture", "software-design", "version-control", "software-testing", "agile-project-management", "technical-documentation", "communication", "problem-solving"]
+  },
+  {
+    "id": 425,
+    "name": "Engineering Manager",
+    "description": "Leads engineering delivery, team development, technical planning, cross-functional collaboration, and continuous improvement.",
+    "skill_ids": ["agile-project-management", "communication", "professional-development", "technical-documentation", "problem-solving", "software-architecture"]
+  },
+  {
+    "id": 426,
+    "name": "Junior Software Developer",
+    "description": "Implements well-defined features, writes maintainable code, learns engineering practices, and contributes to team projects under guidance.",
+    "skill_ids": ["programming-fundamentals", "data-structures-algorithms", "object-oriented-programming", "version-control", "software-testing", "problem-solving", "communication"]
+  }
+]

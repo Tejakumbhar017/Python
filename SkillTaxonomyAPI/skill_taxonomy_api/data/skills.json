@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Python Development",
+    "description": "Build and maintain applications using Python.",
+    "category_id": 1,
+    "proficiency": "Advanced",
+    "technology_ids": [1]
+  },
+  {
+    "id": 2,
+    "name": "Cloud Architecture",
+    "description": "Design reliable, secure, and scalable cloud solutions.",
+    "category_id": 12,
+    "proficiency": "Intermediate",
+    "technology_ids": [2]
+  },
+  {
+    "id": 3,
+    "name": "C# Programming",
+    "description": "Develop applications using C# fundamentals, object-oriented programming, collections, exception handling, delegates, and modern language features.",
+    "category_id": 1,
+    "proficiency": "Advanced",
+    "technology_ids": [3]
+  },
+  {
+    "id": 4,
+    "name": ".NET Development",
+    "description": "Build, configure, debug, and maintain applications using the .NET platform, runtime, SDK, libraries, and project system.",
+    "category_id": 2,
+    "proficiency": "Advanced",
+    "technology_ids": [3]
+  },
+  {
+    "id": 5,
+    "name": "ASP.NET Core",
+    "description": "Develop web applications and backend services using ASP.NET Core, middleware, routing, configuration, logging, and request processing.",
+    "category_id": 2,
+    "proficiency": "Advanced",
+    "technology_ids": [3]
+  },
+  {
+    "id": 6,
+    "name": "RESTful Web API Development",
+    "description": "Design and implement REST APIs using HTTP methods, status codes, resource-oriented URLs, validation, authentication, authorization, and API documentation.",
+    "category_id": 2,
+    "proficiency": "Advanced",
+    "technology_ids": [3, 5, 7]
+  },
+  {
+    "id": 7,
+    "name": "Entity Framework Core",
+    "description": "Work with relational databases using Entity Framework Core, LINQ queries, entity relationships, migrations, change tracking, and database operations.",
+    "category_id": 7,
+    "proficiency": "Intermediate",
+    "technology_ids": [3]
+  },
+  {
+    "id": 8,
+    "name": "Language Integrated Query (LINQ)",
+    "description": "Query, filter, sort, group, project, and transform collections and data sources using LINQ query syntax and method syntax.",
+    "category_id": 1,
+    "proficiency": "Intermediate",
+    "technology_ids": [3]
+  },
+  {
+    "id": 9,
+    "name": "Dependency Injection",
+    "description": "Design loosely coupled applications using dependency injection, service registration, constructor injection, and appropriate service lifetimes.",
+    "category_id": 9,
+    "proficiency": "Intermediate",
+    "technology_ids": [3, 5]
+  },
+  {
+    "id": 10,
+    "name": ".NET Application Testing",
+    "description": "Write and execute unit tests, integration tests, and API tests for .NET applications using testing frameworks, test doubles, and assertions.",
+    "category_id": 18,
+    "proficiency": "Intermediate",
+    "technology_ids": [3]
+  },
+  {
+    "id": 11,
+    "name": "Microservices Architecture",
+    "description": "Design and develop independently deployable services with clear boundaries, service-to-service communication, resilience, observability, and distributed data management.",
+    "category_id": 9,
+    "proficiency": "Advanced",
+    "technology_ids": [3, 5, 7]
+  }
+]
